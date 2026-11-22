@@ -6,7 +6,7 @@
       "estado": "publish",
       "fecha": "2026-11-10 09:00",
       "imagen": true,
-      "huella": "8e4be06bdccd7d1a"
+      "huella": "a4d0f83bb95f69f4"
     },
     "2026-11-13-sintomas-picudo-rojo.md": {
       "post_id": 10030,
@@ -14,7 +14,7 @@
       "estado": "publish",
       "fecha": "2026-11-13 09:00",
       "imagen": true,
-      "huella": "5b332735cc9bf380"
+      "huella": "427a0a946a03c3ec"
     },
     "2026-11-17-que-plantar-otono-jardin.md": {
       "post_id": 10153,
@@ -39,6 +39,22 @@
       "fecha": "2026-12-03 09:00",
       "imagen": true,
       "huella": "423be43445171a22"
+    },
+    "2026-11-24-riego-jardin-invierno.md": {
+      "post_id": 10497,
+      "enlace": "https://jardineriafranciscogomez.com/riego-jardin-invierno/",
+      "estado": "future",
+      "fecha": "2026-11-24 09:00",
+      "imagen": true,
+      "huella": "a757e2d19d903bcd"
+    },
+    "2026-11-27-poda-olivos-frutales.md": {
+      "post_id": 10498,
+      "enlace": "https://jardineriafranciscogomez.com/poda-olivos-frutales/",
+      "estado": "future",
+      "fecha": "2026-11-27 09:00",
+      "imagen": true,
+      "huella": "b5ccd0cad7d05352"
     }
   },
   "fotos_usadas": []
