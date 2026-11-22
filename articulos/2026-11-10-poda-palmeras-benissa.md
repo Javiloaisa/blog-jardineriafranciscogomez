@@ -69,7 +69,7 @@ Una palmera pequeña, con las hojas a la altura de la mano, puede mantenerla uno
 - **Picudo rojo.** Un profesional reconoce los primeros síntomas y protege los cortes en el momento.
 - **Restos.** Una palmera grande genera muchos residuos que hay que cargar y llevar a su sitio.
 
-En Jardinería Francisco Gómez la [poda de árboles y palmeras](https://jardineriafranciscogomez.com/servicio/poda-de-arboles-y-palmeras/) es uno de los trabajos más habituales del invierno. En comunidades, además, conviene planificarla bien porque afecta a zonas comunes, accesos y coches aparcados; si es tu caso, mira también el [mantenimiento de jardines de comunidades](https://jardineriafranciscogomez.com/servicio/mantenimiento-de-comunidades/).
+En Jardinería Francisco Gómez la [poda de árboles y palmeras](https://jardineriafranciscogomez.com/servicio/poda-de-arboles-y-palmeras/) es uno de los trabajos más habituales del invierno. En comunidades, además, conviene planificarla bien porque afecta a zonas comunes, accesos y coches aparcados; si es tu caso, mira también el [mantenimiento de jardines de comunidades](https://jardineriafranciscogomez.com/servicio/mantenimiento-de-comunidades/) y el calendario de tareas del [jardín de la comunidad en invierno](articulo:jardines-comunidades-invierno).
 
 ## Cada cuánto se poda una palmera
 
