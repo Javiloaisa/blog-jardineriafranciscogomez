@@ -6,7 +6,7 @@
       "estado": "publish",
       "fecha": "2026-11-10 09:00",
       "imagen": true,
-      "huella": "a4d0f83bb95f69f4"
+      "huella": "f47f19606ef74e22"
     },
     "2026-11-13-sintomas-picudo-rojo.md": {
       "post_id": 10030,
@@ -22,15 +22,15 @@
       "estado": "publish",
       "fecha": "2026-11-17 09:00",
       "imagen": true,
-      "huella": "5f326457e380e36c"
+      "huella": "b82f5cacc5370f0b"
     },
     "2026-11-20-jardines-comunidades-invierno.md": {
       "post_id": 10154,
       "enlace": "https://jardineriafranciscogomez.com/jardines-comunidades-invierno/",
-      "estado": "future",
+      "estado": "publish",
       "fecha": "2026-11-20 09:00",
       "imagen": true,
-      "huella": "b9f1183035598576"
+      "huella": "e879c3da1330b753"
     },
     "en/2026-12-03-away-winter-garden.md": {
       "post_id": 10490,
@@ -55,6 +55,22 @@
       "fecha": "2026-11-27 09:00",
       "imagen": true,
       "huella": "b5ccd0cad7d05352"
+    },
+    "2026-12-01-cesped-natural-artificial.md": {
+      "post_id": 10754,
+      "enlace": "https://jardineriafranciscogomez.com/cesped-natural-artificial/",
+      "estado": "future",
+      "fecha": "2026-12-01 09:00",
+      "imagen": true,
+      "huella": "391d89564809ec93"
+    },
+    "2026-12-04-tratamiento-preventivo-picudo.md": {
+      "post_id": 10755,
+      "enlace": "https://jardineriafranciscogomez.com/tratamiento-preventivo-picudo/",
+      "estado": "future",
+      "fecha": "2026-12-04 09:00",
+      "imagen": true,
+      "huella": "d5cb3ba839152e58"
     }
   },
   "fotos_usadas": []
