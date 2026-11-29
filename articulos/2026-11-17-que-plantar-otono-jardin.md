@@ -83,7 +83,7 @@ Si vas a reponer una palmera, ten en cuenta que la canaria es la más castigada 
 
 Una planta recién plantada necesita riego aunque sea otoño, hasta que sus raíces salgan del cepellón. Que llueva un día no significa que el agua llegue al fondo del hoyo, y en la Marina Alta pueden pasar semanas sin una gota.
 
-Como criterio práctico: riega en profundidad cuando los primeros centímetros de tierra estén secos al tacto, y espacia los riegos a medida que la planta se asienta. Un riego por goteo con un gotero junto a cada planta nueva facilita mucho las cosas; si tu jardín no lo tiene, la [instalación de sistemas de riego](https://jardineriafranciscogomez.com/servicio/instalacion-de-sistemas-de-riego/) es un buen complemento a la plantación.
+Como criterio práctico: riega en profundidad cuando los primeros centímetros de tierra estén secos al tacto, y espacia los riegos a medida que la planta se asienta. Cuando llegue el frío, ajusta también el resto del jardín con las pautas del [riego del jardín en invierno](articulo:riego-jardin-invierno). Un riego por goteo con un gotero junto a cada planta nueva facilita mucho las cosas; si tu jardín no lo tiene, la [instalación de sistemas de riego](https://jardineriafranciscogomez.com/servicio/instalacion-de-sistemas-de-riego/) es un buen complemento a la plantación.
 
 ## ¿Lo hago yo o llamo a un jardinero?
 

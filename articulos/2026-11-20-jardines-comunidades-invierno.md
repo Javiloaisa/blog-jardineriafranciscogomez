@@ -62,7 +62,7 @@ En comunidades con muchas palmeras, una palmera afectada es un riesgo para todas
 
 ## Riego y plantación: dejar el jardín listo para la primavera
 
-En invierno el riego de un jardín comunitario se reduce mucho, porque las plantas consumen menos agua y llueve más. Un programador que sigue con los horarios de agosto en diciembre desperdicia agua y puede encharcar el césped y pudrir raíces. Lo razonable es ajustarlo al inicio del otoño, volver a revisarlo tras las lluvias fuertes y suspender riegos cuando el suelo ya esté húmedo.
+En invierno el riego de un jardín comunitario se reduce mucho, porque las plantas consumen menos agua y llueve más. Un programador que sigue con los horarios de agosto en diciembre desperdicia agua y puede encharcar el césped y pudrir raíces. Lo razonable es ajustarlo al inicio del otoño, volver a revisarlo tras las lluvias fuertes y suspender riegos cuando el suelo ya esté húmedo. Las frecuencias por tipo de planta y cómo reprogramar el riego automático están en la guía del [riego del jardín en invierno](articulo:riego-jardin-invierno).
 
 El invierno también es buena época para reponer plantas y rellenar huecos. En la costa mediterránea casi todos los arbustos y aromáticas enraízan mejor plantados en esta época; tienes ejemplos en la guía de [qué plantar en otoño en el jardín](articulo:que-plantar-otono-jardin). Elegir especies resistentes a la sequía reduce el gasto de agua de la comunidad durante todo el año.
 
