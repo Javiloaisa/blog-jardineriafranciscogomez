@@ -66,7 +66,7 @@ Una palmera pequeña, con las hojas a la altura de la mano, puede mantenerla uno
 
 - **Altura.** Subir a una palmera de más de tres o cuatro metros con escalera es peligroso. Hace falta equipo de trepa o plataforma elevadora.
 - **Pinchos.** La palmera canaria y la datilera tienen espinas largas y duras en la base de las hojas.
-- **Picudo rojo.** Un profesional reconoce los primeros síntomas y protege los cortes en el momento.
+- **Picudo rojo.** Un profesional reconoce los primeros síntomas, protege los cortes en el momento y puede aprovechar la visita para el [tratamiento preventivo contra el picudo rojo](articulo:tratamiento-preventivo-picudo).
 - **Restos.** Una palmera grande genera muchos residuos que hay que cargar y llevar a su sitio.
 
 En Jardinería Francisco Gómez la [poda de árboles y palmeras](https://jardineriafranciscogomez.com/servicio/poda-de-arboles-y-palmeras/) es uno de los trabajos más habituales del invierno, la misma época en la que toca la [poda de olivos y frutales](articulo:poda-olivos-frutales). En comunidades, además, conviene planificarla bien porque afecta a zonas comunes, accesos y coches aparcados; si es tu caso, mira también el [mantenimiento de jardines de comunidades](https://jardineriafranciscogomez.com/servicio/mantenimiento-de-comunidades/) y el calendario de tareas del [jardín de la comunidad en invierno](articulo:jardines-comunidades-invierno).

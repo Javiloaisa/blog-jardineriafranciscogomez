@@ -72,7 +72,7 @@ Si notas alguno de estos síntomas, lo razonable es:
 
 Cuando se detecta a tiempo, hay tratamientos que pueden salvar la palmera, normalmente combinando la limpieza de las zonas dañadas con productos fitosanitarios específicos. Esos productos y sus dosis están regulados y los debe aplicar un profesional autorizado.
 
-La mejor defensa es la prevención: tratamientos periódicos en las palmeras sanas, podar solo en invierno, proteger siempre los cortes y revisar la copa con regularidad. En Jardinería Francisco Gómez el [tratamiento del picudo rojo](https://jardineriafranciscogomez.com/servicio/tratamiento-del-picudo/) incluye tanto la revisión de palmeras con síntomas como la prevención en las sanas. En zonas como Calpe, con muchas palmeras juntas en urbanizaciones y paseos, prevenir tiene todavía más sentido.
+La mejor defensa es la prevención: tratamientos periódicos en las palmeras sanas, podar solo en invierno, proteger siempre los cortes y revisar la copa con regularidad. Qué métodos hay y cada cuánto se repiten lo contamos en la guía del [tratamiento preventivo del picudo rojo](articulo:tratamiento-preventivo-picudo). En Jardinería Francisco Gómez el [tratamiento del picudo rojo](https://jardineriafranciscogomez.com/servicio/tratamiento-del-picudo/) incluye tanto la revisión de palmeras con síntomas como la prevención en las sanas. En zonas como Calpe, con muchas palmeras juntas en urbanizaciones y paseos, prevenir tiene todavía más sentido.
 
 ## Preguntas frecuentes
 

@@ -103,7 +103,7 @@ Si la lluvia ha sido fuerte y la tierra está mojada en profundidad, no hace fal
 
 ### ¿Cuántos minutos hay que regar el césped en invierno?
 
-Los mismos minutos por riego que en primavera suelen bastar, pero muchos menos días a la semana. Lo importante es que el agua llegue a las raíces y que la superficie se seque entre riegos. Si quedan charcos, el riego es demasiado largo o el suelo drena mal.
+Los mismos minutos por riego que en primavera suelen bastar, pero muchos menos días a la semana. Lo importante es que el agua llegue a las raíces y que la superficie se seque entre riegos. Si quedan charcos, el riego es demasiado largo o el suelo drena mal. Y si el césped te da más trabajo del que compensa, compara las opciones en la guía de [césped natural o artificial en la costa](articulo:cesped-natural-artificial).
 
 ## ¿Quieres dejar el riego listo para el invierno?
 

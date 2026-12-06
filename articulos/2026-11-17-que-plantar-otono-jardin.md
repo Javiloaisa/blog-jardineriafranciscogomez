@@ -46,7 +46,7 @@ Estas son las plantas que mejor agradecen la plantación de otoño en un jardín
 | Flores de temporada | Pensamientos, violas, prímulas, caléndulas, ciclámenes | Dan color de otoño a primavera |
 | Bulbos de primavera | Narcisos, ranúnculos, anémonas, fresias | Pasan el invierno bajo tierra y florecen en primavera |
 
-Los arbustos y las aromáticas son la base de un jardín que gasta poca agua. Agrupadas por necesidades de riego, con piedra o corteza alrededor, forman macizos que casi se mantienen solos.
+Los arbustos y las aromáticas son la base de un jardín que gasta poca agua. Agrupadas por necesidades de riego, con piedra o corteza alrededor, forman macizos que casi se mantienen solos. En muchas casas de la costa sustituyen con ventaja a parte del césped, como explicamos al comparar el [césped natural o artificial y sus alternativas](articulo:cesped-natural-artificial).
 
 ## Flores para plantar en noviembre y bulbos de primavera
 
