@@ -6,7 +6,7 @@
       "estado": "publish",
       "fecha": "2026-11-10 09:00",
       "imagen": true,
-      "huella": "f47f19606ef74e22"
+      "huella": "d1226a67e35b5f3c"
     },
     "2026-11-13-sintomas-picudo-rojo.md": {
       "post_id": 10030,
@@ -14,7 +14,7 @@
       "estado": "publish",
       "fecha": "2026-11-13 09:00",
       "imagen": true,
-      "huella": "427a0a946a03c3ec"
+      "huella": "b384232668304fcf"
     },
     "2026-11-17-que-plantar-otono-jardin.md": {
       "post_id": 10153,
@@ -22,7 +22,7 @@
       "estado": "publish",
       "fecha": "2026-11-17 09:00",
       "imagen": true,
-      "huella": "b82f5cacc5370f0b"
+      "huella": "cbb7a156c5d8292e"
     },
     "2026-11-20-jardines-comunidades-invierno.md": {
       "post_id": 10154,
@@ -43,10 +43,10 @@
     "2026-11-24-riego-jardin-invierno.md": {
       "post_id": 10497,
       "enlace": "https://jardineriafranciscogomez.com/riego-jardin-invierno/",
-      "estado": "future",
+      "estado": "publish",
       "fecha": "2026-11-24 09:00",
       "imagen": true,
-      "huella": "a757e2d19d903bcd"
+      "huella": "d88d6b45dee64199"
     },
     "2026-11-27-poda-olivos-frutales.md": {
       "post_id": 10498,
@@ -71,6 +71,22 @@
       "fecha": "2026-12-04 09:00",
       "imagen": true,
       "huella": "d5cb3ba839152e58"
+    },
+    "2026-12-08-plantas-resistentes-sequia.md": {
+      "post_id": 10762,
+      "enlace": "https://jardineriafranciscogomez.com/plantas-resistentes-sequia/",
+      "estado": "future",
+      "fecha": "2026-12-08 09:00",
+      "imagen": true,
+      "huella": "7e99033d7ed0ddfc"
+    },
+    "2026-12-11-jardin-segunda-residencia.md": {
+      "post_id": 10763,
+      "enlace": "https://jardineriafranciscogomez.com/jardin-segunda-residencia/",
+      "estado": "future",
+      "fecha": "2026-12-11 09:00",
+      "imagen": true,
+      "huella": "d5cc8701e4c9b9d5"
     }
   },
   "fotos_usadas": []
