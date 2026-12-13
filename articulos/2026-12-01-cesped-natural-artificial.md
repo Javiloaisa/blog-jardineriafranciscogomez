@@ -66,7 +66,7 @@ Un césped natural en la costa solo funciona bien con riego automático por aspe
 
 Para decidir entre uno y otro, hazte estas preguntas en este orden:
 
-1. **¿Cuánto vas a estar en la casa?** Si pasas meses fuera y nadie va a segar ni revisar el riego, el natural sufrirá. El artificial o las alternativas sin césped encajan mejor.
+1. **¿Cuánto vas a estar en la casa?** Si pasas meses fuera y nadie va a segar ni revisar el riego, el natural sufrirá. El artificial o las alternativas sin césped encajan mejor, como explicamos en la guía del [mantenimiento del jardín en una segunda residencia](articulo:jardin-segunda-residencia).
 2. **¿Para qué lo quieres?** Para niños jugando, comidas al aire libre o tumbarte en verano, el natural es más agradable. Para que la zona se vea verde y limpia, basta con el artificial.
 3. **¿Cuánto sol le da?** Bajo pinos, algarrobos o a la sombra de la casa, el natural crece ralo. El artificial no depende de la luz.
 4. **¿Cuánta superficie es?** En zonas pequeñas el artificial es cómodo. En praderas grandes, el calor que acumula se nota más.
@@ -79,7 +79,7 @@ Si las respuestas salen mezcladas, la solución suele ser también mezclada: cé
 No todo el jardín tiene que ser césped. En la costa muchas zonas quedan mejor y gastan mucha menos agua con otras soluciones:
 
 - **Tapizantes.** Son plantas rastreras que cubren el suelo como una alfombra, como la lippia o algunas especies de tomillo rastrero. Se pisan poco, pero dan un verde vivo con mucho menos riego que una pradera.
-- **Grava o piedra decorativa** con aromáticas y arbustos mediterráneos, que casi no piden agua.
+- **Grava o piedra decorativa** con aromáticas y arbustos mediterráneos, que casi no piden agua. Tienes una selección por tipos en la guía de [plantas resistentes a la sequía para la Marina Alta](articulo:plantas-resistentes-sequia).
 - **Rocallas y macizos** con plantas autóctonas, que dan volumen y color sin siega.
 
 El otoño y el invierno son buena época para plantar arbustos y aromáticas en la costa; tienes ideas en la guía de [qué plantar en otoño en el jardín](articulo:que-plantar-otono-jardin). En Jardinería Francisco Gómez nos encargamos de la [construcción de jardines con rocallas, fuentes y césped](https://jardineriafranciscogomez.com/servicio/construccion-de-jardines-con-rocallas-fuentes-cesped/), natural o combinado con otras soluciones, según cómo uses el jardín.
