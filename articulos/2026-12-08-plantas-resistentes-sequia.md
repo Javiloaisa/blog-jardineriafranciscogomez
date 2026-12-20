@@ -58,7 +58,7 @@ Entre las aromáticas, el romero, la lavanda, la santolina, el tomillo y la salv
 
 Las plantas tapizantes son las que crecen a ras de suelo y lo cubren como una alfombra. Son la forma más sencilla de sustituir zonas de césped que se pisan poco y gastan mucha agua.
 
-La lippia se extiende rápido, aguanta algo de pisoteo y da un verde vivo con mucho menos riego que una pradera. La gazania tapiza taludes y bordes soleados con flores de colores intensos. El romero rastrero y el tomillo rastrero quedan muy bien cayendo por muros y rocallas.
+La lippia se extiende rápido, aguanta algo de pisoteo y da un verde vivo con mucho menos riego que una pradera. La gazania tapiza taludes y bordes soleados con flores de colores intensos. El romero rastrero y el tomillo rastrero quedan muy bien cayendo por muros y rocallas; si tienes un talud o un rincón seco, en la guía del [jardín con rocalla](articulo:jardin-con-rocalla) explicamos cómo combinarlos con piedra.
 
 Si estás valorando quitar parte del césped, en la guía sobre [césped natural o artificial en la costa](articulo:cesped-natural-artificial) comparamos las opciones. Una advertencia: algunas plantas muy resistentes que se ven en la costa, como la uña de gato o la pita, se consideran invasoras en España. Se escapan del jardín y desplazan a la vegetación autóctona, así que mejor no plantarlas.
 

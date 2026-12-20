@@ -71,7 +71,7 @@ Some jobs can safely wait for your return; others get worse every week.
 
 **Should not wait:**
 
-- **Palm pruning.** Winter, from December to February, is the right time to prune palms, because the red palm weevil is much less active in the cold. If you are away all winter, arrange it rather than leaving it until spring.
+- **Palm pruning.** Winter, from December to February, is the right time to prune palms, because the red palm weevil is much less active in the cold. If you are away all winter, arrange it rather than leaving it until spring. It is also a good moment to have someone check the crown for the [red palm weevil signs](articulo:red-palm-weevil-signs) that are easy to miss from the ground.
 - **Pine processionary nests.** The pine processionary caterpillar builds white, silky nests on pine branches in winter. Its hairs can cause serious reactions in dogs, children and adults, so nests near paths, play areas or windows should be removed by a professional before the caterpillars come down in late winter.
 - **Damage after a storm.** A broken branch resting on a roof or a fence will not get better on its own.
 

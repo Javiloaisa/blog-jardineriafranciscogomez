@@ -78,7 +78,7 @@ Los productos los aplica un profesional, pero hay varias cosas que el propietari
 
 ## Por qué lo debe hacer un profesional
 
-El tratamiento preventivo lo debe aplicar un profesional porque los productos contra el picudo están regulados y solo puede manejarlos un aplicador autorizado, con las dosis y precauciones que marca cada uno. A eso se suma la altura: tratar una palmera de varios metros exige equipo y experiencia para hacerlo con seguridad.
+El tratamiento preventivo lo debe aplicar un profesional porque los productos contra el picudo están regulados y solo puede manejarlos un aplicador autorizado, con las dosis y precauciones que marca cada uno. Si eres administrador o presidente de una comunidad, pregunta por esa habilitación al comparar presupuestos: es uno de los puntos clave para [elegir empresa de jardinería para la comunidad](articulo:elegir-empresa-jardineria-comunidad). A eso se suma la altura: tratar una palmera de varios metros exige equipo y experiencia para hacerlo con seguridad.
 
 Un profesional, además, aprovecha cada visita para revisar la copa y detectar a tiempo cualquier síntoma. En Jardinería Francisco Gómez el [tratamiento del picudo rojo](https://jardineriafranciscogomez.com/servicio/tratamiento-del-picudo/) incluye la prevención en palmeras sanas y la revisión de las que tienen síntomas, y se puede coordinar con la [poda de árboles y palmeras](https://jardineriafranciscogomez.com/servicio/poda-de-arboles-y-palmeras/). En urbanizaciones lo más eficaz es tratar todas las palmeras a la vez; encaja dentro de las tareas del [jardín de la comunidad en invierno](articulo:jardines-comunidades-invierno).
 

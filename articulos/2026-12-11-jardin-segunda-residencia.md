@@ -33,7 +33,7 @@ La buena noticia es que casi todo se resuelve con tres decisiones bien tomadas: 
 
 Un jardín de bajo mantenimiento es el que necesita pocas horas de trabajo al año porque sus plantas están adaptadas al clima y no piden siega, riego frecuente ni podas constantes. En una segunda residencia es la base de todo.
 
-Eso supone menos césped y más arbustos mediterráneos, aromáticas y tapizantes, grava o corteza sobre la tierra para frenar las malas hierbas y pocas macetas, que son lo primero que se seca. Tienes ejemplos en la guía de [plantas resistentes a la sequía](articulo:plantas-resistentes-sequia).
+Eso supone menos césped y más arbustos mediterráneos, aromáticas y tapizantes, grava o corteza sobre la tierra para frenar las malas hierbas y pocas macetas, que son lo primero que se seca. Tienes ejemplos en la guía de [plantas resistentes a la sequía](articulo:plantas-resistentes-sequia). En taludes y rincones secos, un [jardín con rocalla](articulo:jardin-con-rocalla) es otra solución que casi se cuida sola.
 
 ### Riego automático ajustado a cada estación
 
