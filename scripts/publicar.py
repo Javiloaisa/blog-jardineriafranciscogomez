@@ -13,6 +13,9 @@ Sincroniza los artículos de articulos/ con WordPress.
 - Artículos en inglés (articulos/en/) -> se envían con jfg_lang=en: el mu-plugin les pone el idioma
                            inglés de Polylang y la categoría «Gardening tips». Enlace: /en/<slug>/.
 
+- Bloqueo del hosting («One moment, please...») -> reintenta con esperas crecientes (unos 15 min)
+                           antes de dar error; la repesca diaria cubre lo que aún falle.
+
 Variables de entorno: WP_USER, WP_APP_PASSWORD, PEXELS_API_KEY (opcional), WP_URL (opcional).
 """
 from __future__ import annotations
@@ -24,6 +27,7 @@ import os
 import random
 import re
 import sys
+import time
 
 import markdown
 import requests
@@ -113,11 +117,60 @@ def faq_schema(a: dict) -> str:
     return json.dumps(datos, ensure_ascii=False)
 
 
+class _Bloqueo(Exception):
+    """El hosting ha contestado con su página antibots o está saturado: la petición no ha llegado a WordPress."""
+
+
+# Esperas entre reintentos cuando el hosting bloquea (segundos): en total, unos 15 minutos.
+ESPERAS_BLOQUEO = [30, 60, 120, 240, 450]
+
+
+def _es_bloqueo(r: requests.Response) -> bool:
+    """Página «One moment, please...» del hosting, o respuesta de saturación (429/502/503/504) sin JSON."""
+    tipo = r.headers.get("Content-Type", "")
+    if "json" in tipo:
+        return False
+    if r.status_code in (403, 429, 502, 503, 504):
+        return True
+    return r.status_code < 400 and "html" in tipo
+
+
+class _Sesion(requests.Session):
+    """Session que reintenta con esperas crecientes cuando el hosting bloquea la petición.
+
+    Solo se reintenta si la respuesta no viene de WordPress (página antibots o error de saturación
+    sin JSON) o si falla la conexión antes de enviar nada, así que repetir un POST no crea duplicados.
+    """
+
+    def request(self, method, url, *args, **kwargs):
+        for intento, espera in enumerate([*ESPERAS_BLOQUEO, None], start=1):
+            try:
+                r = super().request(method, url, *args, **kwargs)
+                if not _es_bloqueo(r):
+                    return r
+                motivo = f"{r.status_code} {r.headers.get('Content-Type')} ({' '.join(r.text[:80].split())!r})"
+            except requests.ConnectionError as ex:
+                if method.upper() != "GET" and not isinstance(ex, requests.exceptions.ConnectTimeout):
+                    raise
+                r, motivo = None, f"sin conexión ({ex.__class__.__name__})"
+            if espera is None:
+                if r is not None:
+                    return r  # que ok() muestre el error con el contenido de la respuesta
+                raise requests.ConnectionError(f"WordPress sigue sin responder tras {intento} intentos: {motivo}")
+            print(f"::warning::El hosting ha bloqueado {method} {url} [{motivo}]. "
+                  f"Reintento {intento}/{len(ESPERAS_BLOQUEO)} dentro de {espera} s.")
+            time.sleep(espera)
+            # Cookies nuevas: algunas protecciones marcan la sesión que ya han bloqueado
+            self.cookies.clear()
+        raise AssertionError("inalcanzable")
+
+
 class WP:
     def __init__(self, usuario: str, clave: str):
-        self.s = requests.Session()
+        self.s = _Sesion()
         self.s.auth = (usuario, clave)
         self.s.headers["User-Agent"] = "blog-jardineria-github/1.0"
+        self.s.headers["Accept"] = "application/json"
 
     def ok(self, r: requests.Response):
         if r.status_code >= 400:
