@@ -6,6 +6,7 @@
       "estado": "publish",
       "fecha": "2026-11-10 09:00",
       "imagen": true,
+      "foto": "medio:10167",
       "huella": "d1226a67e35b5f3c"
     },
     "2026-11-13-sintomas-picudo-rojo.md": {
@@ -14,6 +15,7 @@
       "estado": "publish",
       "fecha": "2026-11-13 09:00",
       "imagen": true,
+      "foto": "medio:10178",
       "huella": "b384232668304fcf"
     },
     "2026-11-17-que-plantar-otono-jardin.md": {
@@ -22,6 +24,7 @@
       "estado": "publish",
       "fecha": "2026-11-17 09:00",
       "imagen": true,
+      "foto": "pexels:27176067",
       "huella": "cbb7a156c5d8292e"
     },
     "2026-11-20-jardines-comunidades-invierno.md": {
@@ -30,6 +33,7 @@
       "estado": "publish",
       "fecha": "2026-11-20 09:00",
       "imagen": true,
+      "foto": "medio:10179",
       "huella": "e879c3da1330b753"
     },
     "en/2026-12-03-away-winter-garden.md": {
@@ -38,6 +42,7 @@
       "estado": "publish",
       "fecha": "2026-12-03 09:00",
       "imagen": true,
+      "foto": "pexels:14475293",
       "huella": "9bba65f905f57532"
     },
     "2026-11-24-riego-jardin-invierno.md": {
@@ -46,14 +51,16 @@
       "estado": "publish",
       "fecha": "2026-11-24 09:00",
       "imagen": true,
+      "foto": "pexels:29396001",
       "huella": "59c47c60bdf01698"
     },
     "2026-11-27-poda-olivos-frutales.md": {
       "post_id": 10498,
       "enlace": "https://jardineriafranciscogomez.com/poda-olivos-frutales/",
-      "estado": "future",
+      "estado": "publish",
       "fecha": "2026-11-27 09:00",
       "imagen": true,
+      "foto": "pexels:7946962",
       "huella": "b5ccd0cad7d05352"
     },
     "2026-12-01-cesped-natural-artificial.md": {
@@ -62,6 +69,7 @@
       "estado": "publish",
       "fecha": "2026-12-01 09:00",
       "imagen": true,
+      "foto": "pexels:23880122",
       "huella": "ec257326a2294207"
     },
     "2026-12-04-tratamiento-preventivo-picudo.md": {
@@ -70,6 +78,7 @@
       "estado": "publish",
       "fecha": "2026-12-04 09:00",
       "imagen": true,
+      "foto": "pexels:11577277",
       "huella": "f4ceb785ea135cf5"
     },
     "2026-12-08-plantas-resistentes-sequia.md": {
@@ -78,6 +87,7 @@
       "estado": "publish",
       "fecha": "2026-12-08 09:00",
       "imagen": true,
+      "foto": "pexels:12645336",
       "huella": "0287da4e4f625955"
     },
     "2026-12-11-jardin-segunda-residencia.md": {
@@ -86,38 +96,43 @@
       "estado": "publish",
       "fecha": "2026-12-11 09:00",
       "imagen": true,
+      "foto": "medio:10180",
       "huella": "c96cf660324472d6"
     },
     "2026-12-15-elegir-empresa-jardineria-comunidad.md": {
       "post_id": 10769,
       "enlace": "https://jardineriafranciscogomez.com/elegir-empresa-jardineria-comunidad/",
-      "estado": "future",
+      "estado": "publish",
       "fecha": "2026-12-15 09:00",
       "imagen": true,
+      "foto": "medio:10163",
       "huella": "80f09b15d5c71d7d"
     },
     "en/2026-12-17-red-palm-weevil-signs.md": {
       "post_id": 10770,
       "enlace": "https://jardineriafranciscogomez.com/en/red-palm-weevil-signs/",
-      "estado": "future",
+      "estado": "publish",
       "fecha": "2026-12-17 09:00",
       "imagen": true,
+      "foto": "pexels:18186008",
       "huella": "92ca4a3c4e64f9de"
     },
     "2026-12-18-jardin-con-rocalla.md": {
       "post_id": 10771,
       "enlace": "https://jardineriafranciscogomez.com/jardin-con-rocalla/",
-      "estado": "future",
+      "estado": "publish",
       "fecha": "2026-12-18 09:00",
       "imagen": true,
+      "foto": "pexels:31970472",
       "huella": "ad0ecc13083fe014"
     },
     "2026-12-22-riego-goteo-aspersion.md": {
       "post_id": 10818,
       "enlace": "https://jardineriafranciscogomez.com/riego-goteo-aspersion/",
-      "estado": "future",
+      "estado": "publish",
       "fecha": "2026-12-22 09:00",
       "imagen": true,
+      "foto": "pexels:39290448",
       "huella": "4f4603dfc3066d7f"
     },
     "2026-12-25-palmeras-resistentes-picudo.md": {
@@ -126,6 +141,7 @@
       "estado": "future",
       "fecha": "2026-12-25 09:00",
       "imagen": true,
+      "foto": "pexels:38443156",
       "huella": "56b16a69a3417183"
     }
   },
