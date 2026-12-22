@@ -332,7 +332,9 @@ def main() -> None:
         sin_imagen = reg and not reg.get("imagen")
         elegida = fotos_elegidas().get(a["tema"])
         otra_foto = bool(reg and elegida and reg.get("foto") != elegida["foto"])
-        if cambiado or sin_imagen or otra_foto:
+        # Yoast aún no ha recalculado los datos de compartir (og:image) con la foto actual
+        sin_refrescar = reg and reg.get("imagen") and not reg.get("imagen_seo")
+        if cambiado or sin_imagen or otra_foto or sin_refrescar:
             pendientes.append((a, ruta, reg, cambiado, otra_foto))
 
     if not pendientes:
@@ -373,7 +375,7 @@ def main() -> None:
 
             if existente:
                 post = wp.actualizar(existente["id"], payload)
-                accion = "actualizada" if cambiado else "imagen cambiada"
+                accion = "actualizada" if cambiado else "imagen cambiada" if payload else "datos de imagen refrescados"
             else:
                 payload.update({"slug": a["slug"], "comment_status": "closed"})
                 fecha_utc = a["fecha_dt"].astimezone(dt.timezone.utc)
@@ -384,6 +386,11 @@ def main() -> None:
                     payload["status"] = "publish"
                 post = wp.crear(payload)
                 accion = "creada"
+
+            # WordPress asigna la imagen después de guardar la entrada, y Yoast calcula og:image al guardar:
+            # sin este segundo guardado, al compartir la entrada saldría la foto anterior.
+            if "featured_media" in payload and post.get("featured_media"):
+                post = wp.actualizar(post["id"], {"featured_media": post["featured_media"]})
 
             meta = post.get("meta") or {}
             yoast_ok = True
@@ -402,6 +409,7 @@ def main() -> None:
                 "fecha": a["fecha"],
                 "imagen": bool(post.get("featured_media")),
                 "foto": ref_foto,
+                "imagen_seo": bool(post.get("featured_media")),
                 # Si Yoast no recibió los datos, no se guarda la huella: se reintentará en la próxima ejecución
                 "huella": huella(ruta) if yoast_ok else "",
             }
