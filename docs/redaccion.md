@@ -90,7 +90,10 @@ Reparte los artículos entre Benissa, Calpe, Moraira, Teulada, Altea y Xaló (el
 
 ## Imagen destacada
 
-Todas las entradas llevan imagen destacada. Si no hay clave de Pexels o no encuentra foto, el publicador usa una foto real de la empresa según el servicio del tema (ver `FOTOS_PROPIAS` en `scripts/publicar.py`).
+Cada entrada lleva una imagen destacada **distinta**: nunca se repite la de otra entrada.
+
+- La foto de cada tema está elegida en `fotos.json` (por id de tema), con su texto alternativo. No la cambies ni la uses en otro tema.
+- Si añades un tema nuevo y no puedes ver fotos, no lo pongas en `fotos.json`: el publicador busca una sin usar en un banco de imágenes gratuito con `imagen_busqueda`. Por eso `imagen_busqueda` tiene que ser concreta y distinta de la de otros artículos, y `imagen_alt`, general (describe lo que saldrá con esa búsqueda, sin detalles que no puedas saber).
 
 ## Estructura
 

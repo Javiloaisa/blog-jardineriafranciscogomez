@@ -6,8 +6,10 @@ Sincroniza los artículos de articulos/ con WordPress.
                            publicada si ya pasó.
 - Artículo modificado   -> actualiza la entrada existente (texto, título, extracto, Yoast, FAQ),
                            sin tocar su fecha ni su estado. Así se añaden enlaces a artículos anteriores.
-- Sin imagen destacada  -> busca una en Pexels (si hay PEXELS_API_KEY); si no, usa una foto real
-                           de la empresa ya subida a WordPress, según el servicio del tema.
+- Imagen destacada      -> una distinta en cada entrada, nunca repetida. Primero, la elegida para el tema en
+                           fotos.json; si no hay, un banco de imágenes (Pexels con PEXELS_API_KEY; si no,
+                           Openverse, que no pide clave); si falla, una foto de la empresa que no se haya usado.
+                           Si se cambia la foto en fotos.json, solo se actualiza la imagen de la entrada.
 - Enlaces [ancla](articulo:slug) -> se convierten en la URL real del artículo.
 - Preguntas frecuentes  -> se guardan como datos estructurados FAQPage (los imprime el mu-plugin).
 - Artículos en inglés (articulos/en/) -> se envían con jfg_lang=en: el mu-plugin les pone el idioma
@@ -24,7 +26,6 @@ import datetime as dt
 import hashlib
 import json
 import os
-import random
 import re
 import sys
 import time
@@ -32,8 +33,8 @@ import time
 import markdown
 import requests
 
-from articulos import (DIR_ARTICULOS, RAIZ, RE_ENLACE_ARTICULO, SITE, cargar_todos, errores_de,
-                       preguntas_frecuentes, temas)
+from articulos import (DIR_ARTICULOS, RAIZ, RE_ENLACE_ARTICULO, SITE, cargar_todos, errores_de, fotos_elegidas,
+                       preguntas_frecuentes)
 
 ESTADO = RAIZ / "publicados.json"
 CATEGORIA = "Consejos de jardinería"  # la de inglés («Gardening tips») la asigna el mu-plugin
@@ -43,18 +44,10 @@ API = f"{WP_URL}/wp-json/wp/v2"
 PERMALINKS = {"es": WP_URL + "/{slug}/", "en": WP_URL + "/en/{slug}/"}
 VERSION_FORMATO = "2"  # cambiarlo fuerza a reenviar todos los artículos
 
-# Fotos reales de trabajos de la empresa, ya subidas a la biblioteca de medios de WordPress (id de adjunto).
-# Se usan como imagen destacada cuando no hay foto de Pexels. Clave = campo "servicio" de temas.json.
-FOTOS_PROPIAS = {
-    "poda": [10167, 10190],          # palmeras washingtonia podadas · retirada de restos de poda
-    "picudo": [10178],               # palmera revisada frente al picudo
-    "parcelas": [10179],             # acceso de vivienda limpio
-    "jardines": [10180],             # camino con seto de hiedra recortado
-    "comunidades": [10179, 10180],
-    "riego": [10180],
-    "construccion": [10180],
-}
-FOTOS_POR_DEFECTO = [10167, 10163]  # palmeras podadas · furgoneta de la empresa
+# Fotos reales de la empresa, ya subidas a la biblioteca de medios de WordPress (id de adjunto).
+# Último recurso si no responde ningún banco de imágenes; cada una se usa una sola vez.
+FOTOS_PROPIAS = [10167, 10190, 10178, 10179, 10180, 10163]
+MAX_FOTO = 8 * 1024 * 1024  # bytes
 
 resumen: list[str] = []
 
@@ -213,34 +206,91 @@ class WP:
         return self.ok(self.s.post(f"{API}/posts/{post_id}", json=payload, timeout=60))
 
 
-def foto_pexels(consulta: str, usadas: list[int]):
+def descargar(url: str) -> bytes:
+    r = requests.get(url, timeout=60, headers={"User-Agent": "blog-jardineria-github/1.0"})
+    r.raise_for_status()
+    if not r.content.startswith(b"\xff\xd8") or len(r.content) > MAX_FOTO:
+        raise ValueError(f"no es un JPEG válido o pesa demasiado ({len(r.content)} bytes): {url}")
+    return r.content
+
+
+def foto_por_id_pexels(num: str) -> dict:
+    url = f"https://images.pexels.com/photos/{num}/pexels-photo-{num}.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    return {"foto": f"pexels:{num}", "datos": descargar(url), "pie": "Foto: Pexels"}
+
+
+def buscar_pexels(consulta: str):
+    """Candidatas de Pexels: (referencia, url, pie). Vacío si no hay clave."""
     clave = os.getenv("PEXELS_API_KEY", "").strip()
     if not clave:
-        return None
+        return []
+    r = requests.get("https://api.pexels.com/v1/search", timeout=30, headers={"Authorization": clave},
+                     params={"query": consulta, "per_page": 40, "orientation": "landscape"})
+    r.raise_for_status()
+    return [(f"pexels:{p['id']}", p["src"]["large2x"], f"Foto: {p['photographer']} en Pexels")
+            for p in r.json().get("photos", [])]
+
+
+def buscar_openverse(consulta: str):
+    """Candidatas de Openverse con licencia CC0 o dominio público (uso comercial sin atribución). No pide clave."""
+    r = requests.get("https://api.openverse.org/v1/images/", timeout=30,
+                     headers={"User-Agent": "blog-jardineria-github/1.0"},
+                     params={"q": consulta, "license": "cc0,pdm", "category": "photograph", "extension": "jpg",
+                             "aspect_ratio": "wide", "page_size": 20})
+    r.raise_for_status()
+    return [(f"openverse:{p['id']}", p["url"], "Foto: Openverse (CC0)")
+            for p in r.json().get("results", []) if (p.get("width") or 0) >= 1000]
+
+
+def foto_de_banco(consulta: str, usadas: set[str]) -> dict | None:
+    """Primera foto no usada de los bancos de imágenes, por orden de relevancia."""
     for q in (consulta, "mediterranean garden", "gardening"):
-        r = requests.get("https://api.pexels.com/v1/search", timeout=30, headers={"Authorization": clave},
-                         params={"query": q, "per_page": 30, "orientation": "landscape"})
-        r.raise_for_status()
-        fotos = [p for p in r.json().get("photos", []) if p["id"] not in usadas]
-        if fotos:
-            p = random.choice(fotos[:10])
-            img = requests.get(p["src"]["large2x"], timeout=60)
-            img.raise_for_status()
-            return {"id": p["id"], "datos": img.content, "pie": f"Foto: {p['photographer']} en Pexels"}
+        for buscar in (buscar_pexels, buscar_openverse):
+            try:
+                candidatas = [c for c in buscar(q) if c[0] not in usadas]
+            except (requests.RequestException, ValueError, KeyError) as ex:
+                print(f"::warning::{buscar.__name__}({q!r}) ha fallado: {ex}")
+                continue
+            for ref, url, pie in candidatas[:5]:
+                try:
+                    return {"foto": ref, "datos": descargar(url), "pie": pie}
+                except (requests.RequestException, ValueError) as ex:
+                    print(f"::warning::No se puede descargar {ref}: {ex}")
     return None
 
 
-def servicio_de(a: dict) -> str:
-    for t in temas(a["idioma"]):
-        if t["id"] == a.get("tema"):
-            return t.get("servicio", "")
-    return ""
+def fotos_usadas(estado: dict, salvo: str = "") -> set[str]:
+    """Fotos que no se pueden usar: las de otras entradas y las reservadas para otros temas en fotos.json."""
+    usadas = {r["foto"] for ruta, r in estado["entradas"].items() if r.get("foto") and ruta != salvo}
+    return usadas | {f["foto"] for f in fotos_elegidas().values()} | set(estado["fotos_usadas"])
 
 
-def foto_propia(a: dict) -> int:
-    fotos = FOTOS_PROPIAS.get(servicio_de(a)) or FOTOS_POR_DEFECTO
-    n = int(hashlib.sha256(a["slug"].encode()).hexdigest(), 16)
-    return fotos[n % len(fotos)]
+def elegir_foto(a: dict, estado: dict) -> dict | None:
+    """Foto para una entrada: {"foto": referencia, "alt": …} y, si hay que subirla, "datos" y "pie"."""
+    elegida = fotos_elegidas().get(a["tema"])
+    if elegida:
+        tipo, num = elegida["foto"].split(":", 1)
+        if tipo == "medio":
+            return {"foto": elegida["foto"]}
+        try:
+            return {**foto_por_id_pexels(num), "alt": elegida["alt"]}
+        except (requests.RequestException, ValueError) as ex:
+            print(f"::warning::{a['ruta']}: no se puede descargar la foto elegida {elegida['foto']}: {ex}")
+    usadas = fotos_usadas(estado, a["ruta"])
+    foto = foto_de_banco(a["imagen_busqueda"], usadas)
+    if foto:
+        return {**foto, "alt": a["imagen_alt"]}
+    for num in FOTOS_PROPIAS:
+        if f"medio:{num}" not in usadas:
+            return {"foto": f"medio:{num}"}
+    print(f"::warning::{a['ruta']}: no hay ninguna foto nueva; la entrada va sin imagen y se reintenta mañana")
+    return None
+
+
+def id_de_medio(wp: WP, a: dict, foto: dict) -> int:
+    if "datos" in foto:
+        return wp.subir_imagen(foto["datos"], f"{a['slug']}.jpg", foto["alt"], foto["pie"])
+    return int(foto["foto"].split(":", 1)[1])
 
 
 def payload_de(a: dict, cat: int) -> dict:
@@ -280,8 +330,10 @@ def main() -> None:
         reg = estado["entradas"].get(a["ruta"])
         cambiado = not reg or reg.get("huella") != huella(ruta)
         sin_imagen = reg and not reg.get("imagen")
-        if cambiado or sin_imagen:
-            pendientes.append((a, ruta, reg))
+        elegida = fotos_elegidas().get(a["tema"])
+        otra_foto = bool(reg and elegida and reg.get("foto") != elegida["foto"])
+        if cambiado or sin_imagen or otra_foto:
+            pendientes.append((a, ruta, reg, cambiado, otra_foto))
 
     if not pendientes:
         print("Nada que publicar ni actualizar")
@@ -299,29 +351,29 @@ def main() -> None:
     fallos = 0
     resumen.append("| Artículo | Acción | Estado | Fecha |\n|---|---|---|---|")
 
-    for a, ruta, reg in sorted(pendientes, key=lambda x: x[0]["fecha_dt"]):
+    for a, ruta, reg, cambiado, otra_foto in sorted(pendientes, key=lambda x: x[0]["fecha_dt"]):
         try:
             errores = errores_de(a, todos)
             if errores:
                 raise ValueError("; ".join(errores))
 
-            payload = payload_de(a, cat)
-
             existente = wp.entrada(reg["post_id"]) if reg else None
             if not existente:
                 existente = wp.por_slug(a["slug"])
 
-            if not existente or not existente.get("featured_media"):
-                foto = foto_pexels(a["imagen_busqueda"], estado["fotos_usadas"])
+            # Si solo cambia la foto, no se reenvía el texto: así no se pisan retoques hechos en WordPress
+            payload = payload_de(a, cat) if cambiado or not existente else {}
+
+            ref_foto = (reg or {}).get("foto", "")
+            if otra_foto or not existente or not existente.get("featured_media"):
+                foto = elegir_foto(a, estado)
                 if foto:
-                    payload["featured_media"] = wp.subir_imagen(foto["datos"], f"{a['slug']}.jpg", a["imagen_alt"], foto["pie"])
-                    estado["fotos_usadas"].append(foto["id"])
-                else:
-                    payload["featured_media"] = foto_propia(a)
+                    payload["featured_media"] = id_de_medio(wp, a, foto)
+                    ref_foto = foto["foto"]
 
             if existente:
                 post = wp.actualizar(existente["id"], payload)
-                accion = "actualizada"
+                accion = "actualizada" if cambiado else "imagen cambiada"
             else:
                 payload.update({"slug": a["slug"], "comment_status": "closed"})
                 fecha_utc = a["fecha_dt"].astimezone(dt.timezone.utc)
@@ -349,6 +401,7 @@ def main() -> None:
                 "estado": post["status"],
                 "fecha": a["fecha"],
                 "imagen": bool(post.get("featured_media")),
+                "foto": ref_foto,
                 # Si Yoast no recibió los datos, no se guarda la huella: se reintentará en la próxima ejecución
                 "huella": huella(ruta) if yoast_ok else "",
             }

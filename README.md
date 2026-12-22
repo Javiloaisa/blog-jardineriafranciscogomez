@@ -6,7 +6,7 @@ Blog automático de [jardineriafranciscogomez.com](https://jardineriafranciscogo
 
 1. **Cada domingo** una tarea programada de Claude escribe las 2 entradas de la semana siguiente en `articulos/`, siguiendo `docs/redaccion.md` y los temas de `temas.json`, y las sube a `main`.
    Ese mismo día añade enlaces desde artículos anteriores hacia los que ya se han publicado (enlazado interno en los dos sentidos).
-2. **GitHub Actions** (`.github/workflows/publicar.yml`) valida los artículos (SEO, GEO y enlaces) y los manda a WordPress como **entradas programadas** para su fecha, con imagen destacada de Pexels, los campos de Yoast y datos estructurados FAQPage. Si un artículo ya enviado cambia en el repo, actualiza la entrada en WordPress sin tocar su fecha. Lo enviado queda apuntado en `publicados.json`.
+2. **GitHub Actions** (`.github/workflows/publicar.yml`) valida los artículos (SEO, GEO y enlaces) y los manda a WordPress como **entradas programadas** para su fecha, con una imagen destacada distinta en cada una, los campos de Yoast y datos estructurados FAQPage. Si un artículo ya enviado cambia en el repo, actualiza la entrada en WordPress sin tocar su fecha. Lo enviado queda apuntado en `publicados.json`.
 3. **Del domingo al martes** puedes revisarlas en WordPress → Entradas → *Programadas*. Si no las tocas, se publican solas.
 
 ### Blog en inglés
@@ -28,7 +28,7 @@ Cada mañana el workflow vuelve a pasar por si algo falló.
 **En GitHub** → Settings → Secrets and variables → Actions:
 - `WP_USER` = `redaccion`
 - `WP_APP_PASSWORD` = la contraseña de aplicación
-- `PEXELS_API_KEY` = clave gratuita de pexels.com/api (opcional; sin ella no hay imagen destacada)
+- `PEXELS_API_KEY` = clave gratuita de pexels.com/api (opcional; sin ella se usa Openverse, que no pide clave)
 
 Después: pestaña *Actions* → *Publicar en WordPress* → *Run workflow*.
 
@@ -43,4 +43,5 @@ Después: pestaña *Actions* → *Publicar en WordPress* → *Run workflow*.
 
 - **Una entrada antes de publicarse**: edítala directamente en WordPress. El repo no vuelve a tocar lo ya enviado.
 - **Temas**: añade al final de `temas.json` (o `temas_en.json`). Cuando quedan pocos, la tarea del domingo añade más ella misma.
+- **Foto de una entrada**: cambia su tema en `fotos.json` (`pexels:<id>` de la dirección de la foto en pexels.com, o `medio:<id>` de la biblioteca de WordPress). Ninguna se puede repetir. En la siguiente ejecución se cambia solo la imagen.
 - **Estilo**: `docs/redaccion.md` (inglés: `docs/writing-en.md`).

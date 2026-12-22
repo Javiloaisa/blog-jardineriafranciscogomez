@@ -125,6 +125,23 @@ def temas(idioma: str = "es") -> list[dict]:
     return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
 
 
+def fotos_elegidas() -> dict[str, dict]:
+    """Foto elegida a mano para cada tema: {id del tema: {"foto": "pexels:<id>" o "medio:<id>", "alt": …}}."""
+    ruta = RAIZ / "fotos.json"
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+
+
+def errores_fotos() -> list[str]:
+    errores, vistas = [], {}
+    for tema, f in fotos_elegidas().items():
+        if not re.fullmatch(r"(pexels|medio):\d+", f.get("foto", "")) or not f.get("alt"):
+            errores.append(f"fotos.json: «{tema}» necesita foto (pexels:<id> o medio:<id>) y alt")
+        elif f["foto"] in vistas:
+            errores.append(f"fotos.json: «{tema}» repite la foto de «{vistas[f['foto']]}»")
+        vistas[f.get("foto")] = tema
+    return errores
+
+
 def ids_temas(idioma: str = "es") -> set[str]:
     return {t["id"] for t in temas(idioma)}
 
@@ -289,6 +306,7 @@ def cargar_todos() -> tuple[dict[str, dict], list[str]]:
 
 def validar_todos() -> tuple[list[dict], list[str]]:
     todos, errores = cargar_todos()
+    errores += errores_fotos()
     ids = {i: ids_temas(i) for i in IDIOMAS}
     vistos = {"slug": {}, "fecha": {}, "tema": {}}
     for a in todos.values():

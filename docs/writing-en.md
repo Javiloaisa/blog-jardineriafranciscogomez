@@ -98,7 +98,10 @@ Spread the articles across Benissa, Calpe, Moraira, Teulada, Altea and Xaló (th
 
 ## Featured image
 
-Every post has a featured image. If there is no Pexels key or no photo is found, the publisher uses a real company photo according to the topic's service (see `FOTOS_PROPIAS` in `scripts/publicar.py`).
+Every post has a **different** featured image: never reuse the one from another post.
+
+- The photo for each topic is chosen in `fotos.json` (by topic id), with its alt text. Do not change it or use it for another topic.
+- If you add a new topic and cannot look at photos, leave it out of `fotos.json`: the publisher finds an unused one in a free image bank using `imagen_busqueda`. So make `imagen_busqueda` specific and different from other articles, and keep `imagen_alt` general (no details you cannot know).
 
 ## Structure
 
