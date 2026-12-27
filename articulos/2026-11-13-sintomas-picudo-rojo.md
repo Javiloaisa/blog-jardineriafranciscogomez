@@ -78,7 +78,7 @@ La mejor defensa es la prevención: tratamientos periódicos en las palmeras san
 
 ### ¿El picudo rojo ataca a todas las palmeras?
 
-No a todas por igual. La palmera canaria es la más vulnerable y la datilera también puede verse afectada. Otras especies son más resistentes, aunque no inmunes. Si vas a plantar una palmera nueva, infórmate antes sobre qué especie elegir y espera al calor: como explicamos en la guía de [qué plantar en otoño en el jardín](articulo:que-plantar-otono-jardin), las palmeras enraízan mejor plantadas en primavera.
+No a todas por igual. La palmera canaria es la más vulnerable y la datilera también puede verse afectada. Otras especies son más resistentes, aunque no inmunes. Si vas a plantar una palmera nueva, mira antes qué [palmeras resisten mejor al picudo rojo](articulo:palmeras-resistentes-picudo) y espera al calor: como explicamos en la guía de [qué plantar en otoño en el jardín](articulo:que-plantar-otono-jardin), las palmeras enraízan mejor plantadas en primavera.
 
 ### ¿Se puede salvar una palmera con picudo rojo?
 

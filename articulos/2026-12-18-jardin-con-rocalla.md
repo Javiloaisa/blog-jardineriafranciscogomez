@@ -53,7 +53,7 @@ Las mejores plantas para una rocalla en la costa son las que viven a pleno sol, 
 | Arbustos pequeños | Teucrio, helicriso, cineraria marítima, euforbia | Volumen gris o plateado todo el año |
 | Estructura | Palmito, lentisco, mirto | Puntos verdes permanentes entre las rocas |
 
-El palmito es la única palmera autóctona de la Península, un arbusto de hojas en abanico que crece de forma natural entre rocas en la costa de Alicante. Queda muy bien como pieza central.
+El palmito es la única palmera autóctona de la Península, un arbusto de hojas en abanico que crece de forma natural entre rocas en la costa de Alicante. Queda muy bien como pieza central y, además, está entre las [palmeras que mejor resisten al picudo rojo](articulo:palmeras-resistentes-picudo).
 
 Hay especies que conviene evitar aunque se vean en muchas rocallas: la uña de gato, la pita, algunas chumberas y el plumero o rabogato (Pennisetum setaceum) se consideran invasoras en España. Se escapan del jardín y desplazan a la vegetación autóctona. Tienes más alternativas en la guía de [plantas resistentes a la sequía](articulo:plantas-resistentes-sequia).
 
@@ -67,7 +67,7 @@ Construir una rocalla es sencillo de entender, pero pesado de ejecutar: las pied
 4. **Colocar primero las piedras grandes**, enterradas al menos un tercio de su altura para que parezcan salir del suelo y no se muevan. En pendiente, de abajo arriba.
 5. **Rellenar los huecos** entre piedras con tierra ligera y drenante.
 6. **Plantar** de las plantas de estructura a las pequeñas, dejando espacio para lo que crecerán.
-7. **Instalar el goteo** con un gotero por planta antes de cubrir el suelo.
+7. **Instalar el goteo** con un gotero por planta antes de cubrir el suelo. En una rocalla funciona mucho mejor que la aspersión, como explicamos al comparar el [riego por goteo o aspersión](articulo:riego-goteo-aspersion).
 8. **Acolchar con grava** de un color parecido al de las piedras, que remata el conjunto y frena las malas hierbas.
 
 Mover rocas de varios cientos de kilos en una ladera necesita maquinaria y experiencia. Para una rocalla pequeña de jardín puedes hacerlo tú; para un talud entero o rocas grandes, mejor contar con la [construcción de jardines con rocallas, fuentes y césped](https://jardineriafranciscogomez.com/servicio/construccion-de-jardines-con-rocallas-fuentes-cesped/) de un profesional.
