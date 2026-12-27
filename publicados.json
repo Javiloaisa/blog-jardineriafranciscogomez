@@ -18,7 +18,7 @@
       "imagen": true,
       "foto": "medio:10178",
       "imagen_seo": true,
-      "huella": "b384232668304fcf"
+      "huella": "cddfa33b1fb9682a"
     },
     "2026-11-17-que-plantar-otono-jardin.md": {
       "post_id": 10153,
@@ -138,7 +138,7 @@
       "imagen": true,
       "foto": "pexels:31970472",
       "imagen_seo": true,
-      "huella": "ad0ecc13083fe014"
+      "huella": "61a896f0c93ca9a0"
     },
     "2026-12-22-riego-goteo-aspersion.md": {
       "post_id": 10818,
@@ -159,6 +159,36 @@
       "foto": "pexels:38443156",
       "imagen_seo": true,
       "huella": "56b16a69a3417183"
+    },
+    "2026-12-29-xerojardineria-principios-diseno.md": {
+      "post_id": 10839,
+      "enlace": "https://jardineriafranciscogomez.com/xerojardineria-principios-diseno/",
+      "estado": "future",
+      "fecha": "2026-12-29 09:00",
+      "imagen": true,
+      "foto": "pexels:31970463",
+      "imagen_seo": true,
+      "huella": "fae97ad2ad8caf28"
+    },
+    "en/2026-12-31-when-prune-palms-spain.md": {
+      "post_id": 10841,
+      "enlace": "https://jardineriafranciscogomez.com/en/when-prune-palms-spain/",
+      "estado": "future",
+      "fecha": "2026-12-31 09:00",
+      "imagen": true,
+      "foto": "medio:10190",
+      "imagen_seo": true,
+      "huella": "06bb0762066aa6ed"
+    },
+    "2027-01-01-poda-setos-arbustos.md": {
+      "post_id": 10844,
+      "enlace": "https://jardineriafranciscogomez.com/poda-setos-arbustos/",
+      "estado": "future",
+      "fecha": "2027-01-01 09:00",
+      "imagen": true,
+      "foto": "pexels:38936334",
+      "imagen_seo": true,
+      "huella": "e357a2884f503adb"
     }
   },
   "fotos_usadas": []
